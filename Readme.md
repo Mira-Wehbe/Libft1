@@ -52,7 +52,7 @@ Functions that either don't exist in libc or work in a slightly different way. M
 Clone the repo and run `make` at the root:
 
 ```bash
-git clone <your_repo_url>
+git clone <the url>
 cd libft
 make
 ```
